@@ -142,7 +142,11 @@ print("Channel spacings: 0.2, 0.8, 1.6 nm")
 
 ## Sample Output
 
+<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/5a80a233-e060-48c4-add7-a89b279e41ef" />
+<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/58a640e9-6ea5-4309-b94c-2eec55e3e423" />
+<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/4d8483ae-1b90-4d4c-bdc1-9d446f7ffcdf" />
 
 
 ## Result 
 
+The WDM system was successfully simulated using Python. Multiple optical signals with different wavelengths were multiplexed into a single optical channel and separated at the receiver.
